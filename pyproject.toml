@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "meterlens-ai"
+version = "1.0.0"
+description = "Electricity-meter photo reading with image-quality retake gates, consumption anomaly checks and Urdu+English billing-dispute summaries for Pakistan/Gulf households (synthetic-data proof of concept, PIL + numpy)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Ahmad Faraz Khan" }]
+dependencies = ["Pillow>=10.0", "numpy>=1.24"]
+
+[project.scripts]
+meterlens = "meterlens.cli:main"
+
+[tool.setuptools]
+packages = ["meterlens"]
