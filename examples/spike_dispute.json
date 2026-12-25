@@ -1,0 +1,49 @@
+{
+  "case": "spike_dispute",
+  "true_reading_synthetic": "051980",
+  "condition": "clean",
+  "verdict": {
+    "status": "verified",
+    "reading": "051980",
+    "digits": [
+      "0",
+      "5",
+      "1",
+      "9",
+      "8",
+      "0"
+    ],
+    "digit_scores": [
+      0.856,
+      0.849,
+      0.885,
+      0.862,
+      0.875,
+      0.868
+    ],
+    "qc": {
+      "laplacian_var": 2236.05,
+      "saturated_ratio": 0.0,
+      "contrast_spread": 160.3
+    },
+    "retake_reasons": []
+  },
+  "billing_check": {
+    "previous_reading": 50980,
+    "current_reading": 51980,
+    "units": 1000,
+    "history_median_units": 230.0,
+    "flags": [
+      "consumption_spike"
+    ],
+    "anomaly": true,
+    "estimated_bill_pkr": 38700.0,
+    "expected_bill_pkr_at_median": 6220.0,
+    "excess_pkr_vs_median": 32480.0,
+    "tariff_note": "PKR slabs are a stated simple assumption, not an official tariff"
+  },
+  "dispute_summary": {
+    "english": "Previous reading 50980, new reading 51980: 1000 units. Normal month for this household: about 230 units. Finding: consumption is far above this household's normal month. Estimated bill PKR 38,700 (simple slab assumption, not official tariff). That is about PKR 32,480 above a normal month - amount worth disputing with photo proof.",
+    "urdu": "پچھلی ریڈنگ 50980، نئی ریڈنگ 51980، کل 1000 یونٹ۔ اس گھر کی معمول کی ماہانہ کھپت تقریباً 230 یونٹ ہے۔ نتیجہ: اس مہینے کی کھپت گھر کی معمول کی کھپت سے بہت زیادہ ہے۔ اندازاً بل 38,700 روپے (یہ سادہ اندازہ ہے، سرکاری نرخ نہیں)۔ یہ معمول کے مہینے سے تقریباً 32,480 روپے زیادہ ہے، تصویری ثبوت کے ساتھ اس پر اعتراض بنتا ہے۔"
+  }
+}

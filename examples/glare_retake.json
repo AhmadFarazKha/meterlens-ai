@@ -1,0 +1,34 @@
+{
+  "case": "glare_retake",
+  "true_reading_synthetic": "072915",
+  "condition": "glare_severe",
+  "verdict": {
+    "status": "retake",
+    "reading": null,
+    "digits": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "7"
+    ],
+    "digit_scores": [
+      0.63,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.528
+    ],
+    "qc": {
+      "laplacian_var": 98.79,
+      "saturated_ratio": 0.6569,
+      "contrast_spread": 52.3
+    },
+    "retake_reasons": [
+      "glare on the display - change angle and retake",
+      "one or more digits unclear - retake straight-on, closer, with nothing covering the display"
+    ]
+  }
+}

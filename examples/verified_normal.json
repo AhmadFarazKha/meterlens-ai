@@ -1,0 +1,47 @@
+{
+  "case": "verified_normal",
+  "true_reading_synthetic": "048213",
+  "condition": "clean",
+  "verdict": {
+    "status": "verified",
+    "reading": "048213",
+    "digits": [
+      "0",
+      "4",
+      "8",
+      "2",
+      "1",
+      "3"
+    ],
+    "digit_scores": [
+      0.923,
+      0.942,
+      0.934,
+      0.925,
+      0.91,
+      0.941
+    ],
+    "qc": {
+      "laplacian_var": 1845.52,
+      "saturated_ratio": 0.0,
+      "contrast_spread": 158.7
+    },
+    "retake_reasons": []
+  },
+  "billing_check": {
+    "previous_reading": 47980,
+    "current_reading": 48213,
+    "units": 233,
+    "history_median_units": 230.0,
+    "flags": [],
+    "anomaly": false,
+    "estimated_bill_pkr": 6322.0,
+    "expected_bill_pkr_at_median": 6220.0,
+    "excess_pkr_vs_median": 102.0,
+    "tariff_note": "PKR slabs are a stated simple assumption, not an official tariff"
+  },
+  "dispute_summary": {
+    "english": "Previous reading 47980, new reading 48213: 233 units. Normal month for this household: about 230 units. Finding: reading matches normal use - verified. Estimated bill PKR 6,322 (simple slab assumption, not official tariff).",
+    "urdu": "پچھلی ریڈنگ 47980، نئی ریڈنگ 48213، کل 233 یونٹ۔ اس گھر کی معمول کی ماہانہ کھپت تقریباً 230 یونٹ ہے۔ نتیجہ: ریڈنگ معمول کے مطابق ہے، تصدیق شدہ ہے۔ اندازاً بل 6,322 روپے (یہ سادہ اندازہ ہے، سرکاری نرخ نہیں)۔"
+  }
+}
