@@ -1,0 +1,164 @@
+{
+  "project": "MeterLens AI",
+  "data": "SYNTHETIC seeded meter images + consumption histories (no real meter photo, no real household); PKR slabs are a stated assumption, not an official tariff",
+  "seed": 20261225,
+  "images": 240,
+  "conditions": {
+    "blur_mild": {
+      "images": 24,
+      "accepted": 24,
+      "exact_accepted": 24,
+      "digit_correct": 144,
+      "digit_total": 144,
+      "rejected": 0,
+      "coverage_pct": 100.0,
+      "exact_accuracy_accepted_pct": 100.0,
+      "digit_accuracy_accepted_pct": 100.0
+    },
+    "blur_severe": {
+      "images": 24,
+      "accepted": 0,
+      "exact_accepted": 0,
+      "digit_correct": 0,
+      "digit_total": 0,
+      "rejected": 24,
+      "coverage_pct": 0.0,
+      "exact_accuracy_accepted_pct": null,
+      "digit_accuracy_accepted_pct": null
+    },
+    "clean": {
+      "images": 24,
+      "accepted": 24,
+      "exact_accepted": 24,
+      "digit_correct": 144,
+      "digit_total": 144,
+      "rejected": 0,
+      "coverage_pct": 100.0,
+      "exact_accuracy_accepted_pct": 100.0,
+      "digit_accuracy_accepted_pct": 100.0
+    },
+    "glare_mild": {
+      "images": 24,
+      "accepted": 24,
+      "exact_accepted": 24,
+      "digit_correct": 144,
+      "digit_total": 144,
+      "rejected": 0,
+      "coverage_pct": 100.0,
+      "exact_accuracy_accepted_pct": 100.0,
+      "digit_accuracy_accepted_pct": 100.0
+    },
+    "glare_severe": {
+      "images": 24,
+      "accepted": 0,
+      "exact_accepted": 0,
+      "digit_correct": 0,
+      "digit_total": 0,
+      "rejected": 24,
+      "coverage_pct": 0.0,
+      "exact_accuracy_accepted_pct": null,
+      "digit_accuracy_accepted_pct": null
+    },
+    "low_contrast_mild": {
+      "images": 24,
+      "accepted": 24,
+      "exact_accepted": 24,
+      "digit_correct": 144,
+      "digit_total": 144,
+      "rejected": 0,
+      "coverage_pct": 100.0,
+      "exact_accuracy_accepted_pct": 100.0,
+      "digit_accuracy_accepted_pct": 100.0
+    },
+    "low_contrast_severe": {
+      "images": 24,
+      "accepted": 0,
+      "exact_accepted": 0,
+      "digit_correct": 0,
+      "digit_total": 0,
+      "rejected": 24,
+      "coverage_pct": 0.0,
+      "exact_accuracy_accepted_pct": null,
+      "digit_accuracy_accepted_pct": null
+    },
+    "occlusion_mild": {
+      "images": 24,
+      "accepted": 24,
+      "exact_accepted": 24,
+      "digit_correct": 144,
+      "digit_total": 144,
+      "rejected": 0,
+      "coverage_pct": 100.0,
+      "exact_accuracy_accepted_pct": 100.0,
+      "digit_accuracy_accepted_pct": 100.0
+    },
+    "occlusion_severe": {
+      "images": 24,
+      "accepted": 0,
+      "exact_accepted": 0,
+      "digit_correct": 0,
+      "digit_total": 0,
+      "rejected": 24,
+      "coverage_pct": 0.0,
+      "exact_accuracy_accepted_pct": null,
+      "digit_accuracy_accepted_pct": null
+    },
+    "tilt_offset": {
+      "images": 24,
+      "accepted": 23,
+      "exact_accepted": 23,
+      "digit_correct": 138,
+      "digit_total": 138,
+      "rejected": 1,
+      "coverage_pct": 95.8,
+      "exact_accuracy_accepted_pct": 100.0,
+      "digit_accuracy_accepted_pct": 100.0
+    }
+  },
+  "headline": {
+    "readable_images": 144,
+    "unreadable_images": 96,
+    "accepted": 143,
+    "exact_reads": 143,
+    "exact_accuracy_on_accepted_pct": 100.0,
+    "guessed_readings_on_unreadable": 0,
+    "ms_per_image": 117.2
+  },
+  "qc_reject_unreadable": {
+    "tp": 96,
+    "fp": 1,
+    "fn": 0,
+    "precision": 0.9897,
+    "recall": 1.0
+  },
+  "anomaly_cases": 120,
+  "anomaly_detection": {
+    "tp": 36,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0
+  },
+  "anomaly_by_kind": {
+    "drop": {
+      "cases": 12,
+      "flagged": 12
+    },
+    "normal": {
+      "cases": 72,
+      "flagged": 0
+    },
+    "reverse": {
+      "cases": 12,
+      "flagged": 12
+    },
+    "rollover": {
+      "cases": 12,
+      "flagged": 0
+    },
+    "spike": {
+      "cases": 12,
+      "flagged": 12
+    }
+  }
+}
